@@ -1,9 +1,15 @@
 {
  "ultimoAlerta": {
-  "em": 1795199343290,
-  "preco": 351357
+  "em": 1796410427476,
+  "preco": 282473
  },
  "historico": [
+  {
+   "em": 1796410427476,
+   "preco": 282473,
+   "minAnterior": 283562,
+   "whatsapp": "desligado"
+  },
   {
    "em": 1795199343290,
    "preco": 351357,
